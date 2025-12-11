@@ -179,6 +179,21 @@ const ProfilePage = () => {
                 </div>
                 <div className={styles.contributionRight}>
                   <div className={styles.yearTimeline}>
+                    {/* Buttons for desktop */}
+                    <div className={styles.yearButtons}>
+                      <button className={styles.yearButton}>2025</button>
+                      <button className={styles.yearButton}>2024</button>
+                      <button className={styles.yearButton}>2023</button>
+                      <button className={styles.yearButton}>2022</button>
+                      <button className={styles.yearButton}>2021</button>
+                      <button className={styles.yearButton}>2020</button>
+                      <button className={styles.yearButton}>2019</button>
+                      <button className={styles.yearButton}>2018</button>
+                      <button className={styles.yearButton}>2017</button>
+                      <button className={styles.yearButton}>2016</button>
+                    </div>
+                    
+                    {/* Dropdown for mobile */}
                     <select className={styles.yearDropdown} defaultValue="2024">
                       <option value="2025">2025</option>
                       <option value="2024">2024</option>

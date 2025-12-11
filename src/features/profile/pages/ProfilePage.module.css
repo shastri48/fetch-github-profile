@@ -387,7 +387,14 @@
   color: #ffffff;
 }
 
+.yearButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .yearDropdown {
+  display: none;
   width: 100%;
   padding: 8px 32px 8px 12px;
   font-size: 14px;
@@ -416,6 +423,17 @@
   border-color: #0969da;
 }
 
+/* Tablet contribution section */
+@media (max-width: 1024px) {
+  .yearButtons {
+    display: none;
+  }
+  
+  .yearDropdown {
+    display: block;
+  }
+}
+
 /* Mobile contribution section */
 @media (max-width: 768px) {
   .contributionSection {
@@ -432,7 +450,12 @@
     width: 100%;
   }
   
+  .yearButtons {
+    display: none;
+  }
+  
   .yearDropdown {
+    display: block;
     width: 100%;
     font-size: 13px;
     padding: 6px 28px 6px 10px;
