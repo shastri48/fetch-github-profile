@@ -1,0 +1,356 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #24292f;
+  margin: 0;
+}
+
+.container {
+  padding: 16px;
+  border: 1px solid #d0d7de;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  background-color: #f6f8fa;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .wrapper {
+    margin-bottom: 16px;
+  }
+  
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .title {
+    font-size: 14px;
+  }
+  
+  .container {
+    padding: 12px;
+    overflow-x: scroll;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .graphContainer {
+    min-width: 700px;
+  }
+  
+  .echartsWrapper {
+    min-width: 700px;
+    overflow-x: visible;
+  }
+  
+  .monthLabels {
+    min-width: 700px;
+    padding-left: 65px;
+  }
+}
+
+.contributionSettings {
+  font-size: 12px;
+  color: #0969da;
+  cursor: pointer;
+}
+
+.contributionSettings:hover {
+  text-decoration: underline;
+}
+
+.yearButton {
+  padding: 3px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #24292f;
+  background-color: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.yearButton:hover {
+  background-color: #f6f8fa;
+}
+
+.graphContainer {
+  margin-bottom: 8px;
+  min-width: 700px;
+}
+
+.echartsWrapper {
+  margin-top: 8px;
+  margin-bottom: 8px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  padding: 8px;
+  min-width: 700px;
+}
+
+.monthLabels {
+  display: flex;
+  gap: 0;
+  margin-bottom: 8px;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 65px;  /* Match the chart's left grid position (30px grid + 8px wrapper padding) */
+}
+
+.monthLabel {
+  font-size: 10px;
+  color: #57606a;
+  flex: 1;
+  text-align: left;
+}
+
+.monthLabel:first-child {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.graph {
+  display: flex;
+  gap: 4px;
+}
+
+.dayLabels {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-top: 0;
+}
+
+.dayLabel {
+  font-size: 9px;
+  color: #57606a;
+  height: 11px;
+  line-height: 11px;
+  width: 28px;
+  text-align: left;
+}
+
+.weeks {
+  display: flex;
+  gap: 3px;
+  flex: 1;
+}
+
+.week {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.day {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.day:hover {
+  outline: 1px solid rgba(27, 31, 36, 0.15);
+  outline-offset: 1px;
+}
+
+.level0 {
+  background-color: #ebedf0;
+}
+
+.level1 {
+  background-color: #9be9a8;
+}
+
+.level2 {
+  background-color: #40c463;
+}
+
+.level3 {
+  background-color: #30a14e;
+}
+
+.level4 {
+  background-color: #216e39;
+}
+
+.legendFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  gap: 16px;
+}
+
+.footer {
+  font-size: 12px;
+  color: #0969da;
+  text-decoration: none;
+  margin: 0;
+  cursor: pointer;
+}
+
+.footer:hover {
+  text-decoration: underline;
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legendLabel {
+  font-size: 11px;
+  color: #57606a;
+}
+
+.legendBox {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* Tablet styles */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .container {
+    overflow-x: scroll;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .graphContainer {
+    min-width: 700px;
+  }
+  
+  .echartsWrapper {
+    min-width: 700px;
+  }
+  
+  .monthLabels {
+    min-width: 700px;
+  }
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .legendFooter {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .footer {
+    font-size: 11px;
+  }
+  
+  .legend {
+    gap: 3px;
+  }
+  
+  .legendLabel {
+    font-size: 10px;
+  }
+  
+  .legendBox {
+    width: 9px;
+    height: 9px;
+  }
+  
+  .monthLabels {
+    margin-left: 28px;
+  }
+  
+  .monthLabel {
+    font-size: 9px;
+  }
+  
+  .dayLabel {
+    font-size: 8px;
+    width: 24px;
+  }
+  
+  .day {
+    width: 10px;
+    height: 10px;
+  }
+  
+  .graphContainer {
+    min-width: 550px;
+  }
+}
+
+/* Small mobile styles */
+@media (max-width: 480px) {
+  .container {
+    padding: 8px;
+  }
+  
+  .title {
+    font-size: 13px;
+  }
+  
+  .contributionSettings {
+    font-size: 11px;
+  }
+  
+  .graphContainer {
+    min-width: 500px;
+  }
+  
+  .monthLabels {
+    margin-left: 24px;
+  }
+  
+  .monthLabel {
+    font-size: 8px;
+  }
+  
+  .dayLabel {
+    font-size: 7px;
+    width: 20px;
+  }
+  
+  .day {
+    width: 9px;
+    height: 9px;
+  }
+  
+  .weeks {
+    gap: 2px;
+  }
+  
+  .week {
+    gap: 2px;
+  }
+  
+  .footer {
+    font-size: 10px;
+  }
+  
+  .legendLabel {
+    font-size: 9px;
+  }
+  
+  .legendBox {
+    width: 8px;
+    height: 8px;
+  }
+}

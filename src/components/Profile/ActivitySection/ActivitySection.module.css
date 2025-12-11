@@ -1,0 +1,357 @@
+/* ===========================
+   CONTAINER & TITLE
+=========================== */
+.container {
+  margin-bottom: 32px;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #24292f;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #d0d7de;
+}
+
+/* ===========================
+   TIMELINE
+=========================== */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-width: 600px;
+}
+
+.monthBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Month header "October 2025" */
+.monthHeader {
+  font-size: 16px;
+  font-weight: 600;
+  color: #57606a;
+  margin-bottom: 8px;
+}
+
+/* ===========================
+   TIMELINE ENTRY ROW
+=========================== */
+.entryRow {
+  display: flex;
+  flex-direction: row;
+  padding-left: 8px;
+}
+
+/* Dot + Line column */
+.dotColumn {
+  position: relative;
+  width: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background-color: #d0d7de;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.line {
+  flex: 1;
+  width: 2px;
+  background-color: #d8dee4;
+  margin-top: 4px;
+}
+
+/* ===========================
+   ENTRY CONTENT
+=========================== */
+.entryContent {
+  flex: 1;
+  padding-left: 8px;
+}
+
+/* Header row */
+.entryHeader {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  position: relative;
+}
+
+.entryHeader:hover {
+  background-color: #f6f8fa;
+  border-radius: 6px;
+  padding: 8px;
+  margin: 0 -8px;
+}
+
+/* Icon left */
+.icon {
+  width: 16px;
+  height: 16px;
+  fill: #57606a;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+/* Text */
+.entryHeader span {
+  font-size: 14px;
+  color: #24292f;
+  flex: 1;
+}
+
+.entryHeader strong {
+  font-weight: 600;
+}
+
+/* Arrow button */
+.arrowButton {
+  background: none;
+  border: none;
+  padding: 4px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.arrowButton:hover {
+  background-color: #f6f8fa;
+}
+
+.arrowButton svg {
+  width: 16px;
+  height: 16px;
+  fill: #57606a;
+}
+
+/* ===========================
+   DETAILS SECTION (PR LIST)
+=========================== */
+.detailSection {
+  border-left: 2px solid #d8dee4;
+  margin-left: 8px;
+  padding-left: 16px;
+  margin-top: 12px;
+}
+
+.detailList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Repo row */
+.repoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 4px;
+  border-radius: 6px;
+}
+
+.repoItem:hover {
+  background-color: #f6f8fa;
+}
+
+/* Repo name */
+.repoLink {
+  color: #0969da;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.repoLink:hover {
+  text-decoration: underline;
+}
+
+/* Right side: merged badge, status text, menu button */
+.repoRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* PR count badge */
+.countBadge {
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 12px;
+  color: #fff;
+  min-width: 24px;
+  text-align: center;
+}
+
+.merged {
+  background-color: #8250df;
+}
+
+.open {
+  background-color: #1a7f37;
+}
+
+.statusText {
+  font-size: 12px;
+  color: #57606a;
+}
+
+.menuButton {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  transition: background-color 0.2s, opacity 0.2s;
+  opacity: 0;
+}
+
+.repoItem:hover .menuButton {
+  opacity: 1;
+}
+
+.menuButton:hover {
+  background-color: #d0d7de;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #d0d7de;
+  text-align: center;
+}
+
+.showMore {
+  margin-top: 16px;
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  color: #0969da;
+  background: none;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 4px;
+  border: 1px solid #d0d7de;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 768px) {
+  .container {
+    margin-bottom: 16px;
+  }
+  
+  .title {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  
+  .timeline {
+    gap: 24px;
+  }
+  
+  .monthHeader {
+    font-size: 14px;
+  }
+  
+  .entryRow {
+    padding-left: 4px;
+  }
+  
+  .dotColumn {
+    width: 20px;
+  }
+  
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+  
+  .entryContent {
+    padding-left: 6px;
+  }
+  
+  .entryHeader {
+    padding: 6px 0;
+  }
+  
+  .icon {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .entryHeader span {
+    font-size: 13px;
+  }
+  
+  .arrowButton {
+    padding: 2px;
+  }
+  
+  .arrowButton svg {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .detailSection {
+    margin-left: 4px;
+    padding-left: 12px;
+  }
+  
+  .repoItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 4px;
+  }
+  
+  .repoLink {
+    font-size: 13px;
+  }
+  
+  .repoRight {
+    gap: 6px;
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .countBadge {
+    font-size: 11px;
+    padding: 2px 6px;
+  }
+  
+  .statusText {
+    font-size: 11px;
+  }
+  
+  .menuButton {
+    opacity: 1;
+  }
+  
+  .footer {
+    margin-top: 16px;
+    padding-top: 12px;
+  }
+  
+  .showMore {
+    font-size: 13px;
+  }
+}

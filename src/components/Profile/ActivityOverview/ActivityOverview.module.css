@@ -1,0 +1,212 @@
+.wrapper {
+  margin-bottom: 24px;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 16px;
+  border: 1px solid #d0d7de;
+  border-top: 1px solid #d0d7de;
+  border-radius: 0 0 6px 6px;
+  background-color: #f6f8fa;
+  min-width: 600px;
+}
+
+.activityLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activityTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #24292f;
+  margin: 0;
+}
+
+.contributionInfo {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  color: #57606a;
+  line-height: 1.6;
+}
+
+.icon {
+  fill: #57606a;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contributionText {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.repoLink {
+  color: #0969da;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.repoLink:hover {
+  text-decoration: underline;
+}
+
+/* Code Review Graph */
+.activityRight {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid #d0d7de;
+  padding-left: 24px;
+}
+
+.codeReviewGraph {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+}
+
+.graphTitle {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: #57606a;
+  font-weight: 500;
+}
+
+.graphContainer {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verticalLine {
+  position: absolute;
+  left: 50%;
+  top: 15%;
+  bottom: 15%;
+  width: 2px;
+  background-color: #39d353;
+  transform: translateX(-50%);
+}
+
+.horizontalLine {
+  position: absolute;
+  top: 50%;
+  left: 20%;
+  right: 20%;
+  height: 2px;
+  background-color: #39d353;
+  transform: translateY(-50%);
+}
+
+.centerDot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: #39d353;
+  border: 2px solid #f6f8fa;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.graphLabel {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+  color: #57606a;
+  white-space: nowrap;
+}
+
+.percentage {
+  font-weight: 600;
+  color: #24292f;
+  margin-bottom: 2px;
+}
+
+.labelText {
+  font-size: 11px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .wrapper {
+    margin-bottom: 16px;
+  }
+  
+  .container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 12px;
+  }
+  
+  .activityLeft {
+    gap: 10px;
+  }
+  
+  .activityTitle {
+    font-size: 13px;
+  }
+  
+  .activityRight {
+    border-left: none;
+    border-top: 1px solid #d0d7de;
+    padding-left: 0;
+    padding-top: 16px;
+  }
+  
+  .contributionInfo {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  
+  .icon {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .repoLink {
+    font-size: 13px;
+  }
+  
+  .graphContainer {
+    height: 160px;
+  }
+  
+  .graphTitle {
+    font-size: 11px;
+    top: -8px;
+  }
+  
+  .graphLabel {
+    font-size: 11px;
+  }
+  
+  .percentage {
+    font-size: 11px;
+  }
+  
+  .labelText {
+    font-size: 10px;
+  }
+}

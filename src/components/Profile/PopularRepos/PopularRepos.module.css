@@ -1,0 +1,174 @@
+.container {
+  margin-bottom: 24px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #24292f;
+  margin: 0;
+}
+
+.customizeLink {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0969da;
+  text-decoration: none;
+}
+
+.customizeLink:hover {
+  text-decoration: underline;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Tablet - keep 2 columns but smaller gap */
+@media (max-width: 1024px) {
+  .grid {
+    gap: 12px;
+  }
+}
+
+/* Mobile - single column */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.repoCard {
+  padding: 16px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 140px;
+}
+
+/* Mobile repo cards */
+@media (max-width: 768px) {
+  .repoCard {
+    padding: 12px;
+    min-height: auto;
+  }
+}
+
+.repoHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.repoIcon {
+  fill: #57606a;
+  flex-shrink: 0;
+}
+
+.repoName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0969da;
+  text-decoration: none;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repoName:hover {
+  text-decoration: underline;
+}
+
+.visibility {
+  font-size: 12px;
+  padding: 0 7px;
+  font-weight: 500;
+  line-height: 18px;
+  color: #57606a;
+  border: 1px solid #d0d7de;
+  border-radius: 2em;
+}
+
+.forkedFrom {
+  font-size: 12px;
+  color: #57606a;
+  margin: 0;
+}
+
+.forkedFrom a {
+  color: #57606a;
+  text-decoration: none;
+}
+
+.forkedFrom a:hover {
+  color: #0969da;
+  text-decoration: underline;
+}
+
+.description {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #57606a;
+  margin: 0;
+  flex: 1;
+}
+
+.repoUrl {
+  font-size: 12px;
+  color: #0969da;
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repoUrl:hover {
+  text-decoration: underline;
+}
+
+.repoFooter {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 12px;
+  color: #57606a;
+}
+
+.language {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.languageDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #57606a;
+}
+
+.stat svg {
+  opacity: 0.7;
+}
